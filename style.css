@@ -1,0 +1,178 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#0a0010;
+    color:white;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* Header */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 6%;
+    background:#12002a;
+}
+
+.logo{
+    font-family:'Cinzel',serif;
+    color:#FFD700;
+    font-size:1.4rem;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.nav-links a:hover{
+    color:#FFD700;
+}
+
+.nav-cta{
+    background:#FFD700;
+    color:black;
+    padding:10px 20px;
+    border-radius:25px;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero-badge{
+    color:#FFD700;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero span{
+    color:#FFD700;
+}
+
+.hero p{
+    max-width:600px;
+    margin:auto;
+    color:#bbb;
+}
+
+.hero-btns{
+    margin-top:25px;
+}
+
+.btn-primary,
+.btn-outline{
+    padding:12px 20px;
+    border-radius:25px;
+    margin:5px;
+    display:inline-block;
+}
+
+.btn-primary{
+    background:#FFD700;
+    color:black;
+}
+
+.btn-outline{
+    border:1px solid #7B2FBE;
+}
+
+/* Common Section Title */
+.section-divider{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.gold-line{
+    width:60px;
+    height:3px;
+    background:#FFD700;
+    margin:10px auto;
+}
+
+/* Features */
+.features{
+    padding:60px 6%;
+}
+
+.features-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.feature-card{
+    background:#12002a;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.feature-icon{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+/* Testimonials */
+.testimonials{
+    padding:60px 6%;
+}
+
+.testi-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.testi-card{
+    background:#12002a;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:25px;
+    background:#050008;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .features-grid,
+    .testi-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+}
